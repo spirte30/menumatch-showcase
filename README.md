@@ -116,7 +116,11 @@ Average time to compute one recommendation list: 3.03 ms over 75 calls on a deve
 
 ## Demo video
 
-[Watch the demo video (demo.mp4)](demo.mp4)
+
+
+https://github.com/user-attachments/assets/26d4c3d0-e631-4204-b983-4dfdf10003e6
+
+
 
 The video has no sound. It follows one table from scanning the QR code to payment, then shows the admin dashboard.
 
