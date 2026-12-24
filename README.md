@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/26d4c3d0-e631-4204-b983-4dfdf10003e6
 
 - **Full ordering flow:** customer phone, kitchen display, tables and combined bills, and an admin dashboard, all on one backend
 - **Recommendations with a reason:** content-based filtering over 116 menu items that follows what the guest views, adds, orders and rates in that visit
-- **Tested and measured:** 725 automated tests, and an offline evaluation on 15 simulated sessions with its limits stated. Hit Rate@3 was 0.5333, against 0.1333 for popular items and 0.6000 for Content-Based alone
+- **Tested and measured:** 818 automated tests, and an offline evaluation on 15 simulated sessions with its limits stated. Hit Rate@3 was 0.5333, against 0.1333 for popular items and 0.6000 for Content-Based alone
 
 > All orders, sessions and sales figures shown here are test data. The system has not been used in live service at the restaurant.
 
@@ -110,7 +110,7 @@ Average time to compute one recommendation list: 3.03 ms over 75 calls on a deve
 
 ## Testing
 
-- Main suite: **725 of 725 tests passed**, covering the API, authentication, ordering, stock, recommendations, evaluation code and page behavior
+- Main suite: **818 of 818 tests passed**, covering the API, authentication, ordering, stock, recommendations, evaluation code and page behavior
 - Separate audit suite: 88 of 99 passed, 11 skipped because they need a running test server
 
 *Source: pytest runs on 2026-12-24.*
