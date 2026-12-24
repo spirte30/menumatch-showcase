@@ -6,7 +6,7 @@ QR table ordering with session-based menu recommendations, built for my family's
 
 **Python · FastAPI · SQLite · JavaScript · pytest** — solo graduation project, in development. Source code is private.
 
-https://github.com/user-attachments/assets/26d4c3d0-e631-4204-b983-4dfdf10003e6
+https://github.com/user-attachments/assets/44735f7f-c101-4295-a0a9-b6401783d24c
 
 *Demo video, about 2 minutes, no sound: one table from scanning the QR code to payment, then the admin dashboard.*
 
